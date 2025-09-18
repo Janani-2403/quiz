@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="shortcut icon" href="../quiz_logo-removebg-preview.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2 style="color: white;font-size: 50px;">Quiz App</h2>
+  </header>
+<br>
+  <!-- Start Screen -->
+  <div id="start-container" class="quiz-container">
+    <h1>Select a Quiz</h1>
+    <button onclick="startQuiz('html')" class="btn">HTML</button>
+    <button onclick="startQuiz('css')" class="btn">CSS</button>
+    <button onclick="startQuiz('javascript')" class="btn">JavaScript</button>
+  </div>
+
+  <!-- Quiz Container -->
+  <div id="quiz-container" class="quiz-container hide">
+    <h1 id="quiz-title">Quiz</h1>
+    <p id="progress"></p>
+    <p id="timer" style="font-weight:bold; color:red;"></p>
+    <div id="question-container" class="question-container">
+      <h2 id="question">Question Text</h2>
+      <div id="answer-buttons" class="btn-grid"></div>
+    </div>
+    <button id="next-btn" class="next-btn">Next</button>
+    <button id="back-btn" class="restart-btn">Back to Categories</button>
+    <div id="result-container" class="result-container hide">
+      <h2 id="score"></h2>
+      <button id="restart-btn" class="restart-btn">Restart</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Simple HTML, CSS & JS Quiz</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
